@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍎 Food Tracker</h1>
+        <p>Track your daily nutrition journey</p>
+    </header>
+
+    <main class="container">
+        <!-- Quick Add Section -->
+        <section class="quick-add-section">
+            <h2>Quick Add Food</h2>
+            <div class="add-form">
+                <div class="input-group">
+                    <input type="text" placeholder="What did you eat? (e.g., Grilled Chicken)" class="food-name-input">
+                    <input type="number" placeholder="Calories" class="calorie-input">
+                    <select class="meal-type">
+                        <option value="breakfast">🌅 Breakfast</option>
+                        <option value="lunch">☀️ Lunch</option>
+                        <option value="dinner">🌙 Dinner</option>
+                        <option value="snack">🍪 Snack</option>
+                    </select>
+                </div>
+                <button class="add-food-btn">+ Add to My Day</button>
+            </div>
+        </section>
+
+        <!-- Daily Progress -->
+        <section class="progress-section">
+            <div class="daily-stats">
+                <div class="stat-card total-calories">
+                    <h3>Today's Total</h3>
+                    <div class="big-number">1,385</div>
+                    <span>calories consumed</span>
+                </div>
+                <div class="stat-card remaining-calories">
+                    <h3>Remaining</h3>
+                    <div class="big-number">615</div>
+                    <span>calories left</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Chart/Log -->
+        <section class="food-log-section">
+            <div class="log-header">
+                <h3>Today's Food Log</h3>
+                <span class="log-date">Monday, March 18, 2024</span>
+            </div>
+
+            <!-- Breakfast -->
+            <div class="meal-group">
+                <div class="meal-header">
+                    <h4>🌅 Breakfast</h4>
+                    <span class="meal-total">485 calories</span>
+                </div>
+                <div class="food-items">
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🥞 Blueberry Pancakes (2 medium)</span>
+                            <span class="food-time">7:30 AM</span>
+                        </div>
+                        <div class="food-calories">320 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🥓 Turkey Bacon (2 strips)</span>
+                            <span class="food-time">7:35 AM</span>
+                        </div>
+                        <div class="food-calories">165 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                </div>
+                <button class="add-to-meal-btn">+ Add to Breakfast</button>
+            </div>
+
+            <!-- Lunch -->
+            <div class="meal-group">
+                <div class="meal-header">
+                    <h4>☀️ Lunch</h4>
+                    <span class="meal-total">520 calories</span>
+                </div>
+                <div class="food-items">
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🥗 Mediterranean Salad Bowl</span>
+                            <span class="food-time">12:15 PM</span>
+                        </div>
+                        <div class="food-calories">380 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🍞 Whole Grain Roll</span>
+                            <span class="food-time">12:20 PM</span>
+                        </div>
+                        <div class="food-calories">140 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                </div>
+                <button class="add-to-meal-btn">+ Add to Lunch</button>
+            </div>
+
+            <!-- Dinner -->
+            <div class="meal-group">
+                <div class="meal-header">
+                    <h4>🌙 Dinner</h4>
+                    <span class="meal-total">380 calories</span>
+                </div>
+                <div class="food-items">
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🍗 Grilled Chicken Breast (6oz)</span>
+                            <span class="food-time">6:45 PM</span>
+                        </div>
+                        <div class="food-calories">280 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                    <div class="food-entry">
+                        <div class="food-details">
+                            <span class="food-name">🥦 Steamed Broccoli (1 cup)</span>
+                            <span class="food-time">6:50 PM</span>
+                        </div>
+                        <div class="food-calories">100 cal</div>
+                        <button class="remove-btn">×</button>
+                    </div>
+                </div>
+                <button class="add-to-meal-btn">+ Add to Dinner</button>
+            </div>
+
+            <!-- Snacks -->
+            <div class="meal-group">
+                <div class="meal-header">
+                    <h4>🍪 Snacks</h4>
+                    <span class="meal-total">0 calories</span>
+                </div>
+                <div class="food-items">
+                    <div class="empty-meal">
+                        <span>No snacks added yet</span>
+                    </div>
+                </div>
+                <button class="add-to-meal-btn">+ Add Snack</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
